@@ -6,3 +6,4 @@ using the data to know things like:
 3. loss making cities
 4. returns vs reported profit
 5. seasons where most profit made
+results in analysis.md
