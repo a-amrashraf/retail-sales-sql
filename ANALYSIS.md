@@ -14,7 +14,7 @@ Analysis of 9,994 retail orders (2014-2017) in SQLite, answering five business q
 2. Average profit turns negative once the discount goes above 20%.
 3. Philadelphia (-13,838) and Houston (-10,153) are the biggest loss-making cities.
 4. 800 orders (8%) were returned, yet profit on returned orders is still +23,232, so the profit column ignores returns.
-5. Revenue peaks in the last quarter of every year.
+5. Revenue peaks in the last quarter in three of the four years.
 
 ## Data
 Retail Supply Chain Sales Dataset, 9,994 rows. The CSV is not included here; download it from the source and load it into SQLite.
